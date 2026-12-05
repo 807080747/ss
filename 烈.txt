@@ -1,214 +1,345 @@
-iNEWS,#genre#
-無綫新聞台,https://php.946985.filegear-sg.me/tvbnews.php?id=c
-無綫新聞台國際版,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
-Juli-God,#genre#
-翡翠台,https://cdn.qd.je/163189/fct
-翡翠台 4K「字幕」,https://cdn.qd.je/163189/fct4k
-翡翠台「字幕」,https://cdn.qd.je/163189/fct2
-翡翠台「WebVTT字幕」,https://cdn.qd.je/163189/fctvtt
-無綫新聞台,https://cdn.qd.je/163189/wxxw
-無綫新聞台,https://cdn.qd.je/163189/wxxwt
-明珠台「字幕」,https://cdn.qd.je/163189/mzt
-明珠台「WebVTT字幕」,https://cdn.qd.je/163189/mztvtt
-TVB Plus,https://cdn.qd.je/163189/tvbp2
-TVB Plus「字幕」,https://cdn.qd.je/163189/tvbp
-TVB Plus「WebVTT字幕」,https://cdn.qd.je/163189/tvbpvtt
-黃金華劇台「WebVTT字幕」,https://cdn.qd.je/163189/hjhjt
-Now新聞台,https://cdn.qd.je/163189/now
-凤凰中文台,https://cdn.qd.je/163189/fhzw
-凤凰资讯台,https://cdn.qd.je/163189/fhzx
-凤凰香港台,https://cdn.qd.je/163189/fhhk
-HOY TV,https://cdn.qd.je/163189/hoy
-HOY TV,https://cdn.qd.je/163189/hoy2
-HOY 資訊台,https://cdn.qd.je/163189/hoy78
-HOY 國際財經台,https://cdn.qd.je/163189/hoy76
-ViuTV,https://cdn.qd.je/163189/viu
-ViuTVsix,https://cdn.qd.je/163189/viu6
-RTHK31,https://cdn.qd.je/163189/rthk31
-RTHK32,https://cdn.qd.je/163189/rthk32
-RTHK33,https://cdn.qd.je/163189/rthk33
-千禧經典台,https://cdn.qd.je/163189/tvbc
-娛樂新聞台,https://cdn.qd.je/163189/ylxw
-华丽翡翠台,https://cdn.qd.je/163189/hlt
-华丽翡翠台「硬字幕」,https://cdn.qd.je/163189/jade
-华丽翡翠台「新加坡」,https://cdn.qd.je/163189/hlfct
-华丽翡翠台「新加坡」,https://cdn.qd.je/163189/jade2
-TVB1,https://cdn.qd.je/163189/tvb1
-TVBJ1,https://cdn.qd.je/163189/j1
-TVB Drama,https://cdn.qd.je/163189/tvbd
-TVB 功夫台,https://cdn.qd.je/163189/yzwx
-TVB 星河台,https://cdn.qd.je/163189/tvbxh
-TVB 星河台,https://cdn.qd.je/163189/xinghe
-TVB 星河台,https://cdn.qd.je/163189/tvbxh2
-澳視澳門,https://cdn.qd.je/163189/asam
-澳門衛星,https://cdn.qd.je/163189/as
-澳門體育,https://cdn.qd.je/163189/amty
-澳門綜藝,https://cdn.qd.je/163189/amzy
-澳門蓮花,https://cdn.qd.je/163189/amlh
-天映頻道「新加坡」,https://cdn.qd.je/163189/typd
-天映經典「新加坡」,https://cdn.qd.je/163189/ccm
-天映頻道「马来西亚」,https://cdn.qd.je/163189/typd2
-天映經典「馬來西亞」,https://cdn.qd.je/163189/ccm2
-Astro AOD,https://cdn.qd.je/163189/aod
-Astro 歡喜台,https://cdn.qd.je/163189/hxt
-iQIYI,https://cdn.qd.je/163189/iqiyi
-八度空間,https://cdn.qd.je/163189/8tv
-Channel 5,https://cdn.qd.je/163189/ch5
-Channel 8,https://cdn.qd.je/163189/ch8
-Channel U,https://cdn.qd.je/163189/chu
-CCTV1,https://php.jdshipin.com/TVOD/iptv.php?id=cctv1
-CCTV2,https://php.jdshipin.com/TVOD/iptv.php?id=cctv2
-CCTV3,https://php.jdshipin.com/TVOD/iptv.php?id=cctv3
-CCTV4,https://php.jdshipin.com/TVOD/iptv.php?id=cctv4
-CCTV5,https://cdn.qd.je/163189/cctv5
-CCTV5,https://cdn.qd.je/163189/cctv5-2
-CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-CCTV5+,https://cdn.qd.je/163189/cctv5p-2
-CCTV6,https://php.jdshipin.com/TVOD/iptv.php?id=cctv6
-CCTV7,https://php.jdshipin.com/TVOD/iptv.php?id=cctv7
-CCTV8,https://php.jdshipin.com/TVOD/iptv.php?id=cctv8
-CCTV9,https://php.jdshipin.com/TVOD/iptv.php?id=cctv9
-CCTV10,https://php.jdshipin.com/TVOD/iptv.php?id=cctv10
-CCTV11,https://php.jdshipin.com/TVOD/iptv.php?id=cctv11
-CCTV12,https://php.jdshipin.com/TVOD/iptv.php?id=cctv12
-CCTV13,https://php.jdshipin.com/TVOD/iptv.php?id=cctv13
-CCTV13,https://cdn.qd.je/163189/cctv13-2
-CCTV14,https://php.jdshipin.com/TVOD/iptv.php?id=cctv14
-CCTV15,https://php.jdshipin.com/TVOD/iptv.php?id=cctv15
-CCTV16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
-CCTV16,https://cdn.qd.je/163189/cctv16-2
-CCTV17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
-五星体育,https://cdn.qd.je/163189/wxty
-重温经典,https://cdn.qd.je/163189/cwjd2
-重温经典,https://cdn.qd.je/163189/cwjd
-广东珠江,https://cdn.qd.je/163189/gdzj
-广东体育,https://cdn.qd.je/163189/gdty
-广州综合,https://cdn.qd.je/163189/gzzh
-广州新闻,https://cdn.qd.je/163189/gzxw
-广州南国都市,https://cdn.qd.je/163189/ngds
-海峡卫视,https://cdn.qd.je/163189/hxws
-海峡卫视,https://cdn.qd.je/163189/hxws2
-龍華電影台,https://cdn.qd.je/163189/lhdy
-龍華經典台,https://cdn.qd.je/163189/lhjd
-龍華偶像台,https://cdn.qd.je/163189/lhox
-龍華日韓台,https://cdn.qd.je/163189/lhrh
-龍華戲劇台,https://cdn.qd.je/163189/lhxj
-龍華洋片台,https://cdn.qd.je/163189/lhyp
-龍華卡通台,https://cdn.qd.je/163189/lhkt
-金光布袋戲,https://cdn.qd.je/163189/jgbdx
-金光布袋戲,https://cdn.qd.je/163189/jgbdx2
-民視影劇台,https://cdn.qd.je/163189/msyj
-公視戲劇,https://cdn.qd.je/163189/gsxj
-采昌影劇台,https://cdn.qd.je/163189/ccyj
-靖天映畫,https://cdn.qd.je/163189/jtyh
-靖天戲劇台,https://cdn.qd.je/163189/jtxj
-靖天電影台,https://cdn.qd.je/163189/jtdy
-靖洋戲劇台,https://cdn.qd.je/163189/jyxj
-影迷數位電影台,https://cdn.qd.je/163189/ymswdyt
-amc電影台,https://cdn.qd.je/163189/amc
-CinemaWorld,https://cdn.qd.je/163189/cinemaworld
-MCE 我的歐洲電影,https://cdn.qd.je/163189/mce
-經典電影台,https://cdn.qd.je/163189/jddyt
-電影原聲台CMusic,https://cdn.qd.je/163189/cmusic
-DreamWorks 夢工廠動畫,https://cdn.qd.je/163189/dreamworks
-精選動漫台,https://cdn.qd.je/163189/jxdmt
-緯來電影台,https://cdn.qd.je/163189/wldy
-緯來戲劇台,https://cdn.qd.je/163189/wlxj
-緯來體育台,https://cdn.qd.je/163189/wlty
-龍祥時代,https://cdn.qd.je/163189/lxsd
-東森電影台,https://cdn.qd.je/163189/dsdy
-東森戲劇台,https://cdn.qd.je/163189/dsxj
-東森洋片台,https://cdn.qd.je/163189/dsyp
-myTVSuper,#genre#
-翡翠台,https://php.946985.filegear-sg.me/mytv265.php?id=J
-翡翠台 4K,https://php.946985.filegear-sg.me/mytv265.php?id=JUHD
-無綫新聞台,https://php.946985.filegear-sg.me/mytv265.php?id=C
-TVB Plus,https://php.946985.filegear-sg.me/mytv265.php?id=B
-明珠台,https://php.946985.filegear-sg.me/mytv265.php?id=P
-娛樂新聞台,https://php.946985.filegear-sg.me/mytv265.php?id=CTVE
-SUPER FREE,https://php.946985.filegear-sg.me/mytv265.php?id=CWIN
-黃金翡翠台,https://php.946985.filegear-sg.me/mytv265.php?id=TVG
-千禧經典台,https://php.946985.filegear-sg.me/mytv265.php?id=CTVC
-華語劇台,https://php.946985.filegear-sg.me/mytv265.php?id=CDR3
-粵語片台,https://php.946985.filegear-sg.me/mytv265.php?id=CCLM
-亞洲劇台,https://php.946985.filegear-sg.me/mytv265.php?id=CTVS
-黃金華劇台,https://php.946985.filegear-sg.me/mytv265.php?id=TVO
-戲曲台,https://php.946985.filegear-sg.me/mytv265.php?id=CCOC
-美亞電影台,https://php.946985.filegear-sg.me/mytv265.php?id=CMAM
-Thrill,https://php.946985.filegear-sg.me/mytv265.php?id=CTHR
-天映經典頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CCCM
-中國電影頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CMC
-ROCK Action,https://php.946985.filegear-sg.me/mytv265.php?id=CRTX
-ROCK Extreme,https://php.946985.filegear-sg.me/mytv265.php?id=RKEX
-ROCK 綜藝娛樂,https://php.946985.filegear-sg.me/mytv265.php?id=CRTE
-KIX,https://php.946985.filegear-sg.me/mytv265.php?id=CKIX
-Love Nature,https://php.946985.filegear-sg.me/mytv265.php?id=LNH
-Love Nature 4K,https://php.946985.filegear-sg.me/mytv265.php?id=LN4
-Global Trekker,https://php.946985.filegear-sg.me/mytv265.php?id=SMS
-tvN,https://php.946985.filegear-sg.me/mytv265.php?id=CJTV
-無線衛星亞洲台,https://php.946985.filegear-sg.me/mytv265.php?id=CTS1
-創世電視,https://php.946985.filegear-sg.me/mytv265.php?id=CRE
-PopC,https://php.946985.filegear-sg.me/mytv265.php?id=POPC
-無線衛星新聞台,https://php.946985.filegear-sg.me/mytv265.php?id=CTSN
-亞洲新聞台,https://php.946985.filegear-sg.me/mytv265.php?id=CCNA
-半島電視台英語頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CJAZ
-France 24,https://php.946985.filegear-sg.me/mytv265.php?id=CF24
-DW,https://php.946985.filegear-sg.me/mytv265.php?id=CDW1
-NHK World-Japan,https://php.946985.filegear-sg.me/mytv265.php?id=CNHK
-Arirang TV,https://php.946985.filegear-sg.me/mytv265.php?id=CARI
-The Indonesia Channel,https://php.946985.filegear-sg.me/mytv265.php?id=INDO
-SUPER Sports,https://php.946985.filegear-sg.me/mytv265.php?id=SSPT
-myTV SUPER 18台,https://php.946985.filegear-sg.me/mytv265.php?id=C18
-myTV SUPER 直播足球2台,https://php.946985.filegear-sg.me/mytv265.php?id=EVT2
-myTV SUPER 直播足球3台,https://php.946985.filegear-sg.me/mytv265.php?id=EVT3
-myTV SUPER直播足球4台,https://php.946985.filegear-sg.me/mytv265.php?id=EVT4
-myTV SUPER 直播足球5台,https://php.946985.filegear-sg.me/mytv265.php?id=EVT5
-myTV SUPER 直播足球6台,https://php.946985.filegear-sg.me/mytv265.php?id=EVT6
-myTV SUPER 直播足球7台,https://php.946985.filegear-sg.me/mytv265.php?id=EVT7
-SUPER Kids Channel,https://php.946985.filegear-sg.me/mytv265.php?id=KID
-ZooMoo,https://php.946985.filegear-sg.me/mytv265.php?id=ZOO
-Nickelodeon,https://php.946985.filegear-sg.me/mytv265.php?id=CNIKO
-Nick Jr.,https://php.946985.filegear-sg.me/mytv265.php?id=CNIJR
-SUPER 獎門人,https://php.946985.filegear-sg.me/mytv265.php?id=SVAR
-SUPER EYT,https://php.946985.filegear-sg.me/mytv265.php?id=SEYT
-SUPER 識食,https://php.946985.filegear-sg.me/mytv265.php?id=SFOO
-SUPER 識嘆,https://php.946985.filegear-sg.me/mytv265.php?id=STRA
-SUPER Music,https://php.946985.filegear-sg.me/mytv265.php?id=SMUS
-SUPER 金曲,https://php.946985.filegear-sg.me/mytv265.php?id=SGOL
-SUPER 煲劇,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
-SUPER 單元劇,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
-真情SUPER煲,https://php.946985.filegear-sg.me/mytv265.php?id=SDOC
-中央電視台 綜合頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CC1
-中央電視台 中文國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CC4
-中央電視台 娛樂頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CCE
-中央電視台 戲曲頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CCO
-CGTN 記錄頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CGD
-CGTN 英語頻道,https://php.946985.filegear-sg.me/mytv265.php?id=CGE
-雲南瀾湄國際衛視,https://php.946985.filegear-sg.me/mytv265.php?id=YNTV
-東方衛視國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=DTV
-安徽廣播電視台國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=AHTV
-北京電視台國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=BJTV
-福建海峽衛視國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=FJTV
-湖南電視台國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=HNTV
-江蘇電視台國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=JSTV
-廣東廣播電視台大灣區衛視頻道,https://php.946985.filegear-sg.me/mytv265.php?id=GBTV
-浙江電視台國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=ZJTV
-深圳衛視國際頻道,https://php.946985.filegear-sg.me/mytv265.php?id=SZTV
-NewTV古裝劇場,https://php.946985.filegear-sg.me/mytv265.php?id=NWDR
-New TV科教,https://php.946985.filegear-sg.me/mytv265.php?id=NWED
-NewTV養生,https://php.946985.filegear-sg.me/mytv265.php?id=NWHE
-NewTV功夫,https://php.946985.filegear-sg.me/mytv265.php?id=NWMA
-Action Hollywood Movies,https://php.946985.filegear-sg.me/mytv265.php?id=ACTM
-Rialto Classic Movies (RCM),https://php.946985.filegear-sg.me/mytv265.php?id=RCM
-NewsWorld,https://php.946985.filegear-sg.me/mytv265.php?id=NSWD
-TRACE Sport Stars,https://php.946985.filegear-sg.me/mytv265.php?id=TRSP
-TRACE Urban,https://php.946985.filegear-sg.me/mytv265.php?id=TRUR
-Pet Club TV,https://php.946985.filegear-sg.me/mytv265.php?id=PETC
-Globetrotter,https://php.946985.filegear-sg.me/mytv265.php?id=GLBT
-Docsville,https://php.946985.filegear-sg.me/mytv265.php?id=DOCV
-Pulse Documentaries,https://php.946985.filegear-sg.me/mytv265.php?id=PULS
-NOW 70s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW7
-NOW 80s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW8
-NOW 90s00s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW9
-NOW ROCK,https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
-Concerto,https://php.946985.filegear-sg.me/mytv265.php?id=CONC
+1 group-title="马来頻道",TVS
+http://194.147.100.152/jsy/p3.php/?id=eab4gNFSQbeTLQSr4NpmlQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",8TV
+http://194.147.100.152/jsy/p3.php/?id=RlRu0dEWadg_VVvlKsasNQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",RTM
+http://194.147.100.152/jsy/p3.php/?id=Im6yRO2mNhStQZ2xkj1FhA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",NTV7
+http://194.147.100.152/jsy/p3.php/?id=8BNvjER37q6KLaUkQ9eSMA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",AFN
+http://194.147.100.152/jsy/p3.php/?id=JGLCHkABdyVuYgBDu3wQgg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",HBO
+http://194.147.100.152/jsy/p3.php/?id=fAh-dHxXVOtFCZwQYPJP8A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",GOLF
+http://194.147.100.152/jsy/p3.php/?id=q2c3ZG_50Ml_cVo8ylNNbA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",HGTV
+http://194.147.100.152/jsy/p3.php/?id=cpW_AbmK9bnDM7Q08E6sjQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",CNBC
+http://194.147.100.152/jsy/p3.php/?id=0g0XKrL6K2STLkb4SyTlbg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Suntv
+http://194.147.100.152/jsy/p3.php/?id=q2S-MpVJjXxSeEy4WJf9iA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",愛奇藝
+http://194.147.100.152/jsy/p3.php/?id=1OgA6GxqN2OkY2NbMDDJyQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",翡翠台
+http://194.147.100.152/jsy/p3.php/?id=YwKMZ8ync5F4ivj82Gizpw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",欢喜台
+http://194.147.100.152/jsy/p3.php/?id=QhN9G4gErTipf8TMcEMK_g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",TVokey
+http://194.147.100.152/jsy/p3.php/?id=MK_5z1EOGHIo0KgJoo47TQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Starvijay
+http://194.147.100.152/jsy/p3.php/?id=EmR4eGCcFaKF-A-wq5TcKA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",ZEEcinema
+http://194.147.100.152/jsy/p3.php/?id=vOWy39OkTGATQXyUSFaciw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Discovery
+http://194.147.100.152/jsy/p3.php/?id=jUykKdZmuzI-UOykvpKdeA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Tvalhijrah
+http://194.147.100.152/jsy/p3.php/?id=YQAxGienmQk3tXpDsOPHQg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Discoveryasia
+http://194.147.100.152/jsy/p3.php/?id=nJ7yjVMOJQyEqKjeOOjVEw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_QJ
+http://194.147.100.152/jsy/p3.php/?id=RKYUhx0D0svxUmeb68i3AA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Boo
+http://194.147.100.152/jsy/p3.php/?id=whoz35OI9B5GidyNU6WAjQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Aod
+http://194.147.100.152/jsy/p3.php/?id=4enl_WC9BeJs7CqM-NQhCw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Aec
+http://194.147.100.152/jsy/p3.php/?id=4c4yl5SogCOEJcsp2t6m7A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Ria
+http://194.147.100.152/jsy/p3.php/?id=odBNNMYI5g4iXs5bRVb65Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Aura
+http://194.147.100.152/jsy/p3.php/?id=xP1gPdol-0wHTeiAjP89yA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Rania
+http://194.147.100.152/jsy/p3.php/?id=zUXOaFcrh7E30Xtm5qbusg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Awani
+http://194.147.100.152/jsy/p3.php/?id=iqqnS1T_6PrbSz24qz6wLg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Ceria
+http://194.147.100.152/jsy/p3.php/?id=YCwssCCtk3LYtmwAPF4wCA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Oasis
+http://194.147.100.152/jsy/p3.php/?id=LGTAZv0Itwwa0xjhbJWpjQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Citra
+http://194.147.100.152/jsy/p3.php/?id=NAwZnaWnegv51LXS8fVf4g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Prima
+http://194.147.100.152/jsy/p3.php/?id=i2DfyOg1tsr4_zg7ECAFKA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Arena
+http://194.147.100.152/jsy/p3.php/?id=69n3YyyBt1Pl9sYgfltGWQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Arena2
+http://194.147.100.152/jsy/p3.php/?id=6153NdS2Dd8mKt0x1CbLdg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Vellithirai
+http://194.147.100.152/jsy/p3.php/?id=hjRCTzsy-yR0XvzlC7qUqg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Arenbola
+http://194.147.100.152/jsy/p3.php/?id=oaX6qhBhWNiOtitBBri1qw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Arenbola2
+http://194.147.100.152/jsy/p3.php/?id=PQcyVD7XKHTCvls3d0NwVQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Football
+http://194.147.100.152/jsy/p3.php/?id=R7PCOfvFvQD44Wt5xeLADA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Badminton
+http://194.147.100.152/jsy/p3.php/?id=Juu1XNSWGarSnS2d_l9bnA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Sports puls
+http://194.147.100.152/jsy/p3.php/?id=ZwpC3swyI9VpFaI_C-C_3Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Premier league1
+http://194.147.100.152/jsy/p3.php/?id=9Y7JsXW1PPfHKJCrcsCHvg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="马来頻道",Astro_Premier league2
+http://194.147.100.152/jsy/p3.php/?id=tGPGvu6ywoRdGBzJ6w8mvQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",ZEETV
+http://194.147.100.152/jsy/p3.php/?id=5YSJEjsFHKivXU8Q4PZluQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR MAA
+http://194.147.100.152/jsy/p3.php/?id=vvkh7oUX5k0xdFlitbOMHw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",MTV India
+http://194.147.100.152/jsy/p3.php/?id=fC0ZNZtdzxxTzpotMyWUqQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR Puls
+http://194.147.100.152/jsy/p3.php/?id=hGaZn-D-p8pbz1uSZHrRBA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR GOLD
+http://194.147.100.152/jsy/p3.php/?id=ssSDcl7ZIf34MMZt8Ae7Nw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR GOLD2
+http://194.147.100.152/jsy/p3.php/?id=MPnyERd6YVwPAv8HxsZY_A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR MOVIE
+http://194.147.100.152/jsy/p3.php/?id=iKlF-NORHf9eT2FnYTYfSQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR VIJAY
+http://194.147.100.152/jsy/p3.php/?id=BFi_RZRpe7tfL3AlmvG-mQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR BHARAT
+http://194.147.100.152/jsy/p3.php/?id=Hfyvsc1icR1707cyIoQizg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR SPORTS1
+http://194.147.100.152/jsy/p3.php/?id=uF7fkNgKJzq3kbPDAdg7Tg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR SPORTS2
+http://194.147.100.152/jsy/p3.php/?id=Rj0sv5TShW-DcehfeBuBgw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR MOVIES SLT
+http://194.147.100.152/jsy/p3.php/?id=DuIgdljhFlAR7oAwbKo3iQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR MAA MOVIES
+http://194.147.100.152/jsy/p3.php/?id=6m7cwxw9Oy0BMElje4c_Cw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR GOLD SELECT
+http://194.147.100.152/jsy/p3.php/?id=BU9oXcJ-EEL6VqftyNq0hg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR VIJAY Super
+http://194.147.100.152/jsy/p3.php/?id=uKxN2oSJkBzPO_v27CHDig&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR SPORT SELECT1
+http://194.147.100.152/jsy/p3.php/?id=GRgmDIpmOhuokX7ZruW-Zg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="印度頻道",STAR SPORT SELECT2
+http://194.147.100.152/jsy/p3.php/?id=enFVnOQ5RhuUX1xqRYzOPA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",TNTSports 1
+http://194.147.100.152/jsy/p3.php/?id=j8jYFmWmn_G6EZGM8udILA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",TNTSports 2
+http://194.147.100.152/jsy/p3.php/?id=uxgx7sKRr-ErFtdATCkTWA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",TNTSports 3
+http://194.147.100.152/jsy/p3.php/?id=7FOeDqkLRyGhl-OSs-7k6Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",TNTSports 4
+http://194.147.100.152/jsy/p3.php/?id=gHPw8fwYpzj79W1e9YJkcw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports F1
+http://194.147.100.152/jsy/p3.php/?id=na3vdNBgrQ1nFPCUN2Pg1w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Mix
+http://194.147.100.152/jsy/p3.php/?id=DTxFRepfR0eSyH1sF6rU0w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Golf
+http://194.147.100.152/jsy/p3.php/?id=3wpm5p7UEnfXqZrq3FCT4g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports News
+http://194.147.100.152/jsy/p3.php/?id=ym4fe9PvSztPORLKiIBwMQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Plus
+http://194.147.100.152/jsy/p3.php/?id=ksxpiQRTJ-UnMWK-f2u41g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Action
+http://194.147.100.152/jsy/p3.php/?id=fql-kLAeHeBg-Pw4oaLoDA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Racing
+http://194.147.100.152/jsy/p3.php/?id=JCy_12rpv8Y18NMu8k5nsQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Tennis
+http://194.147.100.152/jsy/p3.php/?id=xoyDl7GNjCQQmYJp72RkWA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Cricket
+http://194.147.100.152/jsy/p3.php/?id=mNEpdPv5SUnRr_AqLehLqQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Football
+http://194.147.100.152/jsy/p3.php/?id=2UtoEkx8qshk6hWuC3GfcA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Mainevent
+http://194.147.100.152/jsy/p3.php/?id=oh8-zaO1zjevHJQ55LqebA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="英國頻道",Skysports Premierleague
+http://194.147.100.152/jsy/p3.php/?id=PJ9m8DLJAOJRcwrJehJIVA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",3 เอชดี
+http://194.147.100.152/jsy/p3.php/?id=OtspB53aXjUtGc3JzTS4Ew&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",5 เอชดี
+http://194.147.100.152/jsy/p3.php/?id=DiFWD19tqsC1zlmcOH0-cw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",7 เอชดี
+http://194.147.100.152/jsy/p3.php/?id=oyAgOLY-PY2zdYqkk5r5iA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",เจเคเอ็น 18
+http://194.147.100.152/jsy/p3.php/?id=UjqUC3J8qmiqVPbS8eLhhg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",เนชั่น ชาแนล
+http://194.147.100.152/jsy/p3.php/?id=-HBW5UcRwdYfv3i4NAyz4Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",เวิร์คพอยท์
+http://194.147.100.152/jsy/p3.php/?id=LMN4rQPkqGFV8Hu-kEUlHw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",เอ็นบีที 2 เอชดี
+http://194.147.100.152/jsy/p3.php/?id=zTxTDbp1FrERwPNqsNjFgw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",เอ็มคอท เอชดี 30
+http://194.147.100.152/jsy/p3.php/?id=itcG0XtBUzNEeut8pUs7oQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ไทไชโย
+http://194.147.100.152/jsy/p3.php/?id=4vrhUPuuWCOp3SsYW3OTdQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",โมโน 29
+http://194.147.100.152/jsy/p3.php/?id=h07cq4dvFVM5ud9hM7sjrA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ไทยพีบีเอส เอชดี
+http://194.147.100.152/jsy/p3.php/?id=aA0f-kiMqGw6lZW9mbiyrQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ไทยรัฐทีวี เอชดี
+http://194.147.100.152/jsy/p3.php/?id=1l2ViwNgqBVS8JXJSFUe5g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ทรู ปลูกปัญญา
+http://194.147.100.152/jsy/p3.php/?id=ylgfopXq67nPlWoznxjUKg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ยาตีมทีวี
+http://194.147.100.152/jsy/p3.php/?id=nhsLgH0DaUVcOiZVXxr0hg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",จีเอ็มเอ็ม 25
+http://194.147.100.152/jsy/p3.php/?id=YFPxnXFZ9PStFZrXEQNeIQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ช่อง 8
+http://194.147.100.152/jsy/p3.php/?id=5FtguDkpMbBhieCBt1HVbw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ซีเอ็นเอ็น
+http://194.147.100.152/jsy/p3.php/?id=3xQGQ0ol6wcjvHKiq4RMVA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ทรูโฟร์ยู
+http://194.147.100.152/jsy/p3.php/?id=9bqcCMYK9iuqc76w9CMmkQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ทีพีทีวี
+http://194.147.100.152/jsy/p3.php/?id=Zt27p66oXcsNzPwYLY1ppA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ท็อปนิวส์
+http://194.147.100.152/jsy/p3.php/?id=jA6T5ky4q826yUul07ODJA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ทีเอ็นเอ็น
+http://194.147.100.152/jsy/p3.php/?id=HpfRxEXp-bO-RRA5GDLhdw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ไวท์แชนแนล
+http://194.147.100.152/jsy/p3.php/?id=lNH_D6tqCZ6A9nFRPhCN5Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",การ์ตูนคลับแชนเนล
+http://194.147.100.152/jsy/p3.php/?id=S5O1CgXGtW4l9cRoxmVVNg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",บูมเมอแรง
+http://194.147.100.152/jsy/p3.php/?id=sy2vvb9JEtIjZNTIMjZe7A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",พีพีทีวี เอชดี
+http://194.147.100.152/jsy/p3.php/?id=Ug8glkcbMm3nrM4hYpkk4Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ราม่า แชลเนล
+http://194.147.100.152/jsy/p3.php/?id=m6xrndvqB3LkX6tP7Yqlpg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",วัน เอชดี 31
+http://194.147.100.152/jsy/p3.php/?id=INbIXIWg6Slu_2_DMDBodA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",ธรรมะทีวี
+http://194.147.100.152/jsy/p3.php/?id=wvxPrQUXn2oR8t5xQuIHKA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="泰國頻道",อมรินทร์ ทีวี เอชดี
+http://194.147.100.152/jsy/p3.php/?id=dE7OBaRPjbpi_TRqMh98_Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",CBC
+http://194.147.100.152/jsy/p3.php/?id=8L3Qn2hH3dpg_IKIls_Exw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",CTV
+http://194.147.100.152/jsy/p3.php/?id=UQpfpzOP5uRp3332sMTuJQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",GLB
+http://194.147.100.152/jsy/p3.php/?id=TRqlZuqEWCDeZtWyj2gzfQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",SN1
+http://194.147.100.152/jsy/p3.php/?id=fXz9rCyEfMj3NGGNucSXpA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",SNE
+http://194.147.100.152/jsy/p3.php/?id=zXGdgwDv2oPBowKswvnerA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",MLB
+http://194.147.100.152/jsy/p3.php/?id=OKy0uQ2pqzEj8hrP0Zse8w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",TSN1
+http://194.147.100.152/jsy/p3.php/?id=_YlMrCuqMwBUVJ04mfkt2g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",TSN2
+http://194.147.100.152/jsy/p3.php/?id=YII34TyvQwbA0BgT6bU8pg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",TSN3
+http://194.147.100.152/jsy/p3.php/?id=mNT-xM02OI-wbcI9UyX8dA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",TSN4
+http://194.147.100.152/jsy/p3.php/?id=nZQqeI0kB5FKz0vPEj1o-A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",TSN5
+http://194.147.100.152/jsy/p3.php/?id=qW7D1hbVQlEMzuTw4_GXuw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="加拿大頻道",SN360
+http://194.147.100.152/jsy/p3.php/?id=q33f3CQVN9tlMtcwZAcVyw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",НТВ
+http://194.147.100.152/jsy/p3.php/?id=JWQhPUpSoPD2Mrjnzra08A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",1_HD
+http://194.147.100.152/jsy/p3.php/?id=DyB1ceGu6nYLpuL4RHQi7w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",везда
+http://194.147.100.152/jsy/p3.php/?id=KZKxiAd1qhj7uGdOs1f_nw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",Футбол
+http://194.147.100.152/jsy/p3.php/?id=fyqWMDbju1vetFjgart41g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",ULTRA HD
+http://194.147.100.152/jsy/p3.php/?id=t3BvNZPyZFcVxPoHl0DDpg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",Hollywood
+http://194.147.100.152/jsy/p3.php/?id=4i4BV8eZxEv93ecYj7OUcg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",Star Cinema
+http://194.147.100.152/jsy/p3.php/?id=x7f08IcnsMNSIV2mAbS76Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",Матч ТВ
+http://194.147.100.152/jsy/p3.php/?id=0l3zr1UHhQM3MvITXpy_DA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! БОЕЦ
+http://194.147.100.152/jsy/p3.php/?id=LTinkjMpS_nwrOpdzOyzHg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! ИГРА
+http://194.147.100.152/jsy/p3.php/?id=bykk_A2zJAZXd01R48fS2Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! АРЕНА
+http://194.147.100.152/jsy/p3.php/?id=2JrDYBKMGWiRCb3CZx6fKA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! СТРАНА
+http://194.147.100.152/jsy/p3.php/?id=V3CQV4uk3OOkZd-4XMGWIA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! ФУТБОЛ 1
+http://194.147.100.152/jsy/p3.php/?id=Wi0UGjd7Hpw6DQGh9A8xGg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! ФУТБОЛ 2
+http://194.147.100.152/jsy/p3.php/?id=9lytt4gVEZY3Mc3GMlzo3A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="俄羅斯頻道",МАТЧ! ФУТБОЛ 3
+http://194.147.100.152/jsy/p3.php/?id=nd1QqebWk8YTIaIH8Dr5rA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",CM+(多音轨)|cmp
+http://194.147.100.152/jsy/p3.php/?id=0aIsr5XIcDbVTBnsJ0a7wg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",E樂(多音轨)|E樂
+http://194.147.100.152/jsy/p3.php/?id=necRlMiva6TPWN9k70qfAA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",佳樂(多音轨)|佳樂
+http://194.147.100.152/jsy/p3.php/?id=UMXnm123rtdCZDiIAH-Gew&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",CNA
+http://194.147.100.152/jsy/p3.php/?id=fTXeiojx9ZsZS6g8tXtr4Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Suria
+http://194.147.100.152/jsy/p3.php/?id=JmXl5kpyj3UXcpVed9sFRg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",SPOTV
+http://194.147.100.152/jsy/p3.php/?id=H_5OP1cFQqbNwHp2mD_-VA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",SPOTV2
+http://194.147.100.152/jsy/p3.php/?id=_-WAWKO-rbvivyRw8KbX1Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Now Jelli
+http://194.147.100.152/jsy/p3.php/?id=c_doI0qFGxAsfC8PBaopag&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HITS
+http://194.147.100.152/jsy/p3.php/?id=aGCtLXk8TDydY6vlJEKZzA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",NOW 70s
+http://194.147.100.152/jsy/p3.php/?id=th6kLGVc8A1rZMWG9L1PLQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",NOW 80s
+http://194.147.100.152/jsy/p3.php/?id=ZEMTLFW28G2ddObPpNoSZA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",W-Sport
+http://194.147.100.152/jsy/p3.php/?id=aYSesz_s_VU8-U3CTgVLKA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",NOW ROCK
+http://194.147.100.152/jsy/p3.php/?id=9S-ixm2zTFGD6jxx3xAdag&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HITS now
+http://194.147.100.152/jsy/p3.php/?id=dDZeD8CuXZHmtALHWgfKxg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HitsMovies
+http://194.147.100.152/jsy/p3.php/?id=QIZkt-6r80gl6lEATWgPVA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Vasantham
+http://194.147.100.152/jsy/p3.php/?id=Sup1hzIKbej_mxiL4ik32g&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Channel5
+http://194.147.100.152/jsy/p3.php/?id=wqWz7qPwuFIvpncCt_y7JQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Channel8
+http://194.147.100.152/jsy/p3.php/?id=3lpytx-ApjBmNlq1R0ChlA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",ChannelU
+http://194.147.100.152/jsy/p3.php/?id=RMqzrVbtZlkKv7dZpnzvmw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",天映頻道(SG)
+http://194.147.100.152/jsy/p3.php/?id=j3X6c94hFqf87Im5kKhbHQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HUB 都會台
+http://194.147.100.152/jsy/p3.php/?id=kaA6veHM5IDgz8KfjyS6Gg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HUB 娛家台
+http://194.147.100.152/jsy/p3.php/?id=26C5cOw5Z74UHg-tlNar1w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HUB 如意台
+http://194.147.100.152/jsy/p3.php/?id=5iuaIenOd-1-1Q03i6E4Xg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier1
+http://194.147.100.152/jsy/p3.php/?id=k2xMvv3wA-DTwgvfpBNeRw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier2
+http://194.147.100.152/jsy/p3.php/?id=KNEffGbDzhO_4ED98kmjPA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier3
+http://194.147.100.152/jsy/p3.php/?id=oCL2DAWfzMKefgYZagkmaA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier4
+http://194.147.100.152/jsy/p3.php/?id=oBT9AhZiTgyrZS8E5gQ2NQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier5
+http://194.147.100.152/jsy/p3.php/?id=JRS0MO9WtQ-dCkGomJ23Rw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier6
+http://194.147.100.152/jsy/p3.php/?id=3WK0zVRLTubak2DDWLejpg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubPremier7
+http://194.147.100.152/jsy/p3.php/?id=AJAZYStcwNgbKbddxjj4-A&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_1
+http://194.147.100.152/jsy/p3.php/?id=8E5puv0x6Sfusrs2ViGqWA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_2
+http://194.147.100.152/jsy/p3.php/?id=dPShkhG9YDJNl18iBzBNRA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_3
+http://194.147.100.152/jsy/p3.php/?id=vk_1Zi4nZB9KeVz5miWwpg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_4
+http://194.147.100.152/jsy/p3.php/?id=0XW2oPLtszWLEKqNsn7Ikg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_5
+http://194.147.100.152/jsy/p3.php/?id=O2TzRBM8U7LsUA9UiPwPHg&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_6
+http://194.147.100.152/jsy/p3.php/?id=60jobLJpFEueA8RbZiXJ1w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_7
+http://194.147.100.152/jsy/p3.php/?id=pCNDg67V9DRFZ1CLjCVLaA&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",HubSports_8
+http://194.147.100.152/jsy/p3.php/?id=DqARalzip6vj4JMhV8fXtw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Fight Sports
+http://194.147.100.152/jsy/p3.php/?id=BQHxIPcG9QuBv0jkpm0Fyw&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Beinsports 1
+http://194.147.100.152/jsy/p3.php/?id=Yl9aGZDSNjrH2JBIAYcDCQ&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Beinsports 2
+http://194.147.100.152/jsy/p3.php/?id=fRBNhQWU60ahLmyJnjgT2w&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+#EXTINF:-1 group-title="新加坡頻道",Beinsports 3
+http://194.147.100.152/jsy/p3.php/?id=C8EqB1Wr8A-a9Y2ekX1v1Q&uid=l1.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
+.fHIJDKIStzUYOmj_CrYweyi8WoQbfrgkA5Xfl9lb_qnPDcrZ6xM
