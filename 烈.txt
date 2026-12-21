@@ -70,6 +70,17 @@ TVBS新闻,sop://br4.gmtv.net:80/23103
 新时代西部,sop://br4.gmtv.net:80/40022
 
 网,#genre#
+中天新聞台,http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
+華視新聞台,http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
+中視新聞台,http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
+寰宇台灣台,http://220.135.64.124:5050/of-4gtv-4gtv156/index.m3u8?proxy=true
+華視,http://220.135.64.124:5050/of-4gtv-4gtv041/index.m3u8?proxy=true
+中視,http://220.135.64.124:5050/of-4gtv-4gtv040/index.m3u8?proxy=true
+亞洲旅遊台,http://220.135.64.124:5050/of-4gtv-4gtv076/index.m3u8?proxy=true
+ELTV生活英語台,http://220.135.64.124:5050/of-4gtv-4gtv076/index.m3u8?proxy=true
+FashionTV 時尚頻道,http://220.135.64.124:5050/of-4gtv-4gtv085/index.m3u8?proxy=true
+國會頻道1,http://220.135.64.124:5050/of-4gtv-4gtv084/index.m3u8?proxy=true
+國會頻道2,http://220.135.64.124:5050/of-4gtv-4gtv085/index.m3u8?proxy=true
 轮播周星驰,http://192.151.150.154/live/lbzxc.m3u8
 轮播周润发,http://192.151.150.154/live/lbzrf.m3u8
 轮播成龙,http://192.151.150.154/live/lbcl.m3u8
